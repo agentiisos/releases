@@ -11,9 +11,24 @@
 
 <a href="https://agentiis.com/download"><img src="https://img.shields.io/badge/⬇%20%20SCARICA%20DA%20AGENTIIS.COM-4f6ef7?style=for-the-badge" alt="Scarica da agentiis.com"></a>
 
-<img src="assets/agentiisos-home.webp" alt="AgentiisOS — i tuoi agenti pronti a partire" width="720">
+<img src="assets/home-launchers.png" alt="AgentiisOS — la home coi tuoi launcher: Hermes, OpenClaw, Claude Code" width="760">
 
 </div>
+
+---
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="assets/memory-graph.png" alt="La mappa 3D della memoria: la conoscenza dei tuoi agenti, navigabile" width="100%"><br>
+<sub>🧠 <b>La memoria, come una mappa stellare</b> — ogni documento e conversazione diventa un nodo navigabile in 3D</sub>
+</td>
+<td width="50%" align="center">
+<img src="assets/agents-office.png" alt="L'ufficio agenti: installa, sincronizza e gestisci i tuoi agenti Agentiis" width="100%"><br>
+<sub>🏢 <b>L'ufficio dei tuoi agenti</b> — installa dal marketplace, sincronizza, apri il server di ognuno</sub>
+</td>
+</tr>
+</table>
 
 ---
 
