@@ -6,7 +6,9 @@
 *Your AI agent lives on your computer.*
 
 ![Stato](https://img.shields.io/badge/🚀%20prima%20release-in%20arrivo-f7b32b?style=for-the-badge)
-[![Piattaforma](https://img.shields.io/badge/Windows%2010%2F11-x64-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://agentiis.com/download)
+[![Windows](https://img.shields.io/badge/Windows%2010%2F11-x64-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://agentiis.com/download)
+[![macOS](https://img.shields.io/badge/macOS%2011+-Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white)](https://agentiis.com/download)
+[![Linux](https://img.shields.io/badge/Linux-x86__64-fcc624?style=for-the-badge&logo=linux&logoColor=black)](https://agentiis.com/download)
 
 <!-- Alla PRIMA release pubblicata, sostituire il badge "in arrivo" con questi due dinamici:
 [![Ultima versione](https://img.shields.io/github/v/release/agentiisos/releases?label=ultima%20versione&color=4f6ef7&style=for-the-badge)](https://github.com/agentiisos/releases/releases/latest)
@@ -57,16 +59,24 @@ dal sito al tuo computer, dove possono fare molto di più.
 > **Scarica sempre da [agentiis.com/download](https://agentiis.com/download)** — la pagina
 > ufficiale mostra i requisiti, le istruzioni e l'impronta SHA-256 per verificare il file.
 
-| File | A cosa serve |
-|---|---|
-| `AgentiisOS_<versione>_x64-setup.exe` | Installer per Windows 10/11 (64 bit) |
-| `SHA256SUMS.txt` | Impronte per verificare l'integrità del download |
+| File | Sistema | A cosa serve |
+|---|---|---|
+| `AgentiisOS_<versione>_x64-setup.exe` | Windows 10/11 (64 bit) | Installer, firmato Authenticode |
+| `AgentiisOS_<versione>_aarch64.dmg` | macOS 11+ (Apple Silicon) | Immagine disco, firmata e autenticata da Apple |
+| `AgentiisOS_<versione>_amd64.AppImage` | Linux x86_64 | Eseguibile portabile, si aggiorna da solo |
+| `AgentiisOS_<versione>_amd64.deb` | Debian/Ubuntu x86_64 | Pacchetto di sistema — **non** si aggiorna da solo |
+| `SHA256SUMS.txt` | tutti | Impronte per verificare l’integrità del download |
 
-**Verifica del file** (PowerShell):
+> I file `.sig` e `.app.tar.gz` presenti negli asset servono all’aggiornamento automatico:
+> non scaricarli a mano, non installano nulla.
+
+**Verifica del file** — Windows (PowerShell):
 
 ```powershell
 Get-FileHash .\AgentiisOS_*_x64-setup.exe -Algorithm SHA256
 ```
+
+Su macOS `shasum -a 256 AgentiisOS_*`, su Linux `sha256sum AgentiisOS_*`.
 
 Il risultato deve coincidere con la riga in `SHA256SUMS.txt` e con l'impronta pubblicata
 sulla pagina di download.
@@ -75,7 +85,11 @@ sulla pagina di download.
 tu. Ogni aggiornamento è firmato crittograficamente — l'app rifiuta qualsiasi file non firmato
 da noi.
 
-🍎🐧 **macOS e Linux**: in arrivo. Le novità passano da [agentiis.com](https://agentiis.com).
+🍎 **macOS**: build per Apple Silicon (M1 e successivi), firmata e autenticata da Apple —
+si apre con un doppio clic, senza avvisi. Su Mac Intel scrivici: prepariamo quella versione
+se c’è richiesta.
+
+🐧 **Linux**: AppImage x86_64 (si aggiorna da sola) e `.deb` per Debian/Ubuntu.
 
 ---
 
@@ -89,7 +103,7 @@ with **zero telemetry**.
 
 **Always download from [agentiis.com/download](https://agentiis.com/download)** and verify the
 SHA-256 checksum shown on the page. Updates are cryptographically signed — the app refuses
-anything not signed by us. macOS and Linux builds are on the way.
+anything not signed by us. Available for Windows, macOS (Apple Silicon) and Linux.
 
 ---
 
