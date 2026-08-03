@@ -5,15 +5,11 @@
 **Il tuo agente AI vive sul tuo computer.**
 *Your AI agent lives on your computer.*
 
-![Stato](https://img.shields.io/badge/🚀%20prima%20release-in%20arrivo-f7b32b?style=for-the-badge)
+[![Ultima versione](https://img.shields.io/github/v/release/agentiisos/releases?label=ultima%20versione&color=4f6ef7&style=for-the-badge)](https://github.com/agentiisos/releases/releases/latest)
+[![Download](https://img.shields.io/github/downloads/agentiisos/releases/total?label=download&color=2ea44f&style=for-the-badge)](https://github.com/agentiisos/releases/releases)
 [![Windows](https://img.shields.io/badge/Windows%2010%2F11-x64-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://agentiis.com/download)
 [![macOS](https://img.shields.io/badge/macOS%2011+-Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white)](https://agentiis.com/download)
 [![Linux](https://img.shields.io/badge/Linux-x86__64-fcc624?style=for-the-badge&logo=linux&logoColor=black)](https://agentiis.com/download)
-
-<!-- Alla PRIMA release pubblicata, sostituire il badge "in arrivo" con questi due dinamici:
-[![Ultima versione](https://img.shields.io/github/v/release/agentiisos/releases?label=ultima%20versione&color=4f6ef7&style=for-the-badge)](https://github.com/agentiisos/releases/releases/latest)
-[![Download](https://img.shields.io/github/downloads/agentiisos/releases/total?label=download&color=2ea44f&style=for-the-badge)](https://github.com/agentiisos/releases/releases)
--->
 
 <a href="https://agentiis.com/download"><img src="https://img.shields.io/badge/⬇%20%20SCARICA%20DA%20AGENTIIS.COM-4f6ef7?style=for-the-badge" alt="Scarica da agentiis.com"></a>
 
