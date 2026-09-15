@@ -9,7 +9,6 @@
 [![Download](https://img.shields.io/github/downloads/agentiisos/releases/total?label=download&color=2ea44f&style=for-the-badge)](https://github.com/agentiisos/releases/releases)
 [![Windows](https://img.shields.io/badge/Windows%2010%2F11-x64-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://agentiis.com/agentiisos)
 [![macOS](https://img.shields.io/badge/macOS%2011+-Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white)](https://agentiis.com/agentiisos)
-[![Linux](https://img.shields.io/badge/Linux-x86__64-fcc624?style=for-the-badge&logo=linux&logoColor=black)](https://agentiis.com/agentiisos)
 
 <a href="https://agentiis.com/agentiisos"><img src="https://img.shields.io/badge/⬇%20%20SCARICA%20DA%20AGENTIIS.COM-4f6ef7?style=for-the-badge" alt="Scarica da agentiis.com"></a>
 
@@ -59,8 +58,6 @@ dal sito al tuo computer, dove possono fare molto di più.
 |---|---|---|
 | `AgentiisOS_<versione>_x64-setup.exe` | Windows 10/11 (64 bit) | Installer, firmato Authenticode |
 | `AgentiisOS_<versione>_aarch64.dmg` | macOS 11+ (Apple Silicon) | Immagine disco, firmata e autenticata da Apple |
-| `AgentiisOS_<versione>_amd64.AppImage` | Linux x86_64 | Eseguibile portabile — **non** si aggiorna da solo (in verifica) |
-| `AgentiisOS_<versione>_amd64.deb` | Debian/Ubuntu x86_64 | Pacchetto di sistema — **non** si aggiorna da solo |
 | `SHA256SUMS.txt` | tutti | Impronte per verificare l’integrità del download |
 
 > Il file `.app.tar.gz` serve all’aggiornamento automatico di macOS: non scaricarlo a
@@ -86,10 +83,6 @@ da noi.
 si apre con un doppio clic, senza avvisi. Su Mac Intel scrivici: prepariamo quella versione
 se c’è richiesta.
 
-🐧 **Linux**: AppImage x86_64 e `.deb` per Debian/Ubuntu. L’aggiornamento automatico
-su Linux non è ancora attivo: non l’abbiamo ancora provato su una macchina vera, e
-preferiamo non promettere un aggiornamento che nessuno ha visto funzionare.
-
 ---
 
 ## 🇬🇧 What is AgentiisOS
@@ -102,7 +95,7 @@ with **zero telemetry**.
 
 **Always download from [agentiis.com/agentiisos](https://agentiis.com/agentiisos)** and verify the
 SHA-256 checksum shown on the page. Updates are cryptographically signed — the app refuses
-anything not signed by us. Available for Windows, macOS (Apple Silicon) and Linux.
+anything not signed by us. Available for Windows and macOS (Apple Silicon).
 
 ---
 
